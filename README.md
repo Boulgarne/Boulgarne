@@ -45,7 +45,6 @@ Everything I do is on my portfolio website → [boulgarne.github.io](https://bou
   - **Network monitoring & cybersecurity**
 - 🎓 Currently studying : **BTS SIO SISR** — Melun, France
 - 🌐 Languages : FR · EN B2 · IT C1 · ES B1
-- ⚽ Football R2 player
 - 📫 Reach out to me: [boulgarne.github.io/#contact](https://boulgarne.github.io/#contact)
 
 <br>
